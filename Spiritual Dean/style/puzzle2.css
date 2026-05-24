@@ -1,0 +1,32 @@
+.puzzle2 {
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    padding-bottom: 27.17vh;
+    padding-top: 10vh;
+}
+
+.slide {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 2px;
+    position: relative;
+    background-color: black;
+    border: 5px solid black;
+}
+
+.tile {
+    width: 100px;
+    height: 100px;
+    background-image: url('/images/spiral.gif');
+    background-size: 300px 300px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.empty {
+    background: #222;
+    cursor: default;
+}

@@ -1,0 +1,323 @@
+:root {
+  --border-color: rgb(210, 82, 190); /* global scope */
+}
+
+body{
+    background-image: url(../images/background.jpg);
+    background-attachment:fixed;
+    /*background-size:10%;
+    background-position: center;*/
+}
+
+#main{
+    margin: 15vh 10% 0vh;
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    background-color: #feb6e8;
+    height: auto;
+
+     display: grid;
+     /* main layout: use 5 equal 20% columns because several items reference column 5 */
+     grid-template-columns: repeat(5, 20%);
+     /* keep the first (auto) row and fixed-height rows, and ensure any implicit rows
+         created by grid-area placements also get the same height */
+     grid-template-rows: auto 15.571vw 15.571vw 15.571vw 15.571vw 15.571vw 15.571vw 15.571vw;
+     grid-auto-rows: 15.571vw;
+}
+
+#head{
+    grid-column:1 / span 5;
+    text-align: center;
+}
+
+#greetings{
+    margin-top:10vh;
+    grid-column:1 / span 5;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 1rem;
+    opacity: 1;
+    transition: opacity 0.6s ease;
+}
+
+#greetings.fade-out{
+    opacity: 0;
+    pointer-events: none;
+}
+
+#site-content{
+    display: contents;
+}
+
+#site-content > *{
+    transition: opacity 0.6s ease;
+}
+
+#site-content.content-hidden{
+    display: none;
+}
+
+#site-content.awaiting-reveal > *{
+    opacity: 0;
+    pointer-events: none;
+}
+
+.enter-toggle{
+    grid-column:1 / span 5;
+    text-align: center;
+    cursor: pointer;
+    margin: 2vh 0;
+    font-family: "Comic Sans MS", cursive;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+
+.enter-toggle.hidden{
+    display: none;
+}
+
+#prez{
+    border-top: 2px solid var(--border-color);
+    border-bottom: 2px solid var(--border-color);
+    grid-area:2 / 1 / span 2/ span 1;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-image: url(../images/backgrounds/purplestars.gif);
+    color: white;    
+    /*height: fit-content;*/
+}
+
+#center{
+    border: 2px solid var(--border-color);
+    grid-area:2 / 2 / span 2/ span 3;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-image: url(../images/inback.png);
+}
+
+#small{
+    grid-area:2 / 5;
+    aspect-ratio: 1 / 1;
+    background-image: url(../images/sky.jpg);
+    background-size: cover;
+    background-position: center;
+    padding:0;
+}
+
+#pookies{
+    border-top: 2px solid var(--border-color);
+    border-bottom: 2px solid var(--border-color);
+    grid-area:3 / 5 / span 2/ span 1;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    gap:5px;
+    width:90%;
+    background-image: url(../images/backgrounds/hearts.gif);
+}
+
+#poems{
+    border-right: 2px solid var(--border-color);
+    border-bottom: 2px solid var(--border-color);
+    grid-area:4 / 1 / span 2/ span 2;
+    background-image: url(../images/backgrounds/cloud.gif);
+}
+
+#character{
+    grid-area: 4 / 3 / span 1/ span 2;
+    background-image: url(../images/class.jpg);
+    background-size: cover;
+    background-position: center;
+    display:flex;
+    flex-direction: column;
+}
+
+#stuff{
+    display:flex;
+    width:80%;
+    gap:0;
+}
+
+#stuff div{
+    width:5vw;
+    
+}
+
+#safe{
+    height:60%;
+    display:flex;
+    align-items: left;
+}
+
+#longer{
+    border: 2px solid var(--border-color);
+    grid-area: 5 / 3 / span 1/ span 3;
+    background-image: url(../images/backgrounds/redswirlbg.gif);
+
+}
+
+#kittycontainer{
+    height:70%;
+    display:flex;
+    justify-content: space-between;
+}
+
+#catandfruit{
+    width:70%;
+    display: flex;
+    flex-direction: column;
+}
+
+#kitties{
+    width:100%;
+    height:60%;
+    display:flex;
+    margin-top: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+    justify-content: space-evenly;
+}
+
+#chosen{
+    width:100%;
+    height:20%;
+    display:flex;
+    margin-top: 0;
+    padding-top: 0;
+    justify-content: space-evenly;
+}
+
+#chosen div{
+    width:1vw;
+    height: 1vw;
+
+}
+
+#fruits{
+    display:flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    align-items:center;
+    padding-top:0;
+}
+
+#feed{
+    border-radius: 5px;
+    background-color: white;
+    border: 2px dashed hotpink;
+    color: hotpink;
+    margin-bottom: 0;
+
+}
+
+#hidden{
+    position: relative;
+    border-right: 2px solid var(--border-color);
+    border-bottom: 2px solid var(--border-color);
+    grid-area:6 / 1 / span 1/ span 1;
+    background-image: url(../images/gift_inside.png);
+    background-size: contain;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#intermediate{
+    grid-area: 6/2/span 1/span 1;
+    border-right: 2px solid var(--border-color);
+    border-bottom: 2px solid var(--border-color);
+    background-image: url(../images/square_background.jpg);
+    background-size: 100% 100%;
+    display:flex;
+    flex-direction: column;
+}
+
+#bar{
+    grid-area: 6/3/span 2/span 1;
+    background-image: url(../images/diary.jpg);
+    background-size: 100% 100%;   /* stretches bg to match div width & height */
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#lyin{
+    grid-area: 6/4/span 1/span 2;
+    border-left: 2px solid var(--border-color);
+    background-image: url(../images/abbie.gif);
+    background-size: 100% 100%;   /* stretches bg to match div width & height */
+    background-repeat: no-repeat;
+    cursor: pointer;
+}
+
+#big{
+    grid-area: 7/4/span 2/span 2;
+    border-top: 2px solid var(--border-color);
+    border-left: 2px solid var(--border-color);
+    padding: 0;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(../images/pink_cloud.jpg);
+}
+
+#cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 13vw;
+  height: 13vw;
+
+  /*cursor: grab;   /* looks draggable */
+  z-index: 10;    /* stays on top */
+  background-image: url(../images/gift_outside.png);
+  /*background-size: contain;*/
+}
+
+
+#nook{
+    grid-area:7 / 1 / span 1/ span 2;
+    border-right: 2px solid var(--border-color);
+    border-bottom: 2px solid var(--border-color);
+    display:flex;
+    padding-top: 0.5vh;
+    background-image: url(../images/acnh.jpg);
+}
+
+#artist{
+    grid-area:9 / 4 / span 1/ span 2;
+    border-top: 2px solid var(--border-color);
+    border-left: 2px solid var(--border-color);
+    display: flex;
+    background-image: url(../images/tree.jpg);
+    background-position: center center; /* top, bottom, left, right also work */
+
+}
+
+#yap{
+    display:flex;
+    flex-direction: row;
+}
+
+.inner{
+    background-color: white;
+    border: 2px dashed hotpink;
+    border-radius: 20px;
+    height:75%;
+    color: hotpink;
+}
+
+
+
+div, header{
+    padding: 10px;
+}

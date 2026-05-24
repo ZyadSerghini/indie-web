@@ -1,0 +1,155 @@
+body{
+  background-color: rgb(119, 87, 144);
+  overflow-x: hidden;
+  margin-bottom: 15vh;
+}
+
+
+@font-face {
+  font-family: opiated; /* set name */
+  src: url(../fonts/opiated.ttf); /* url of the font */
+}
+
+@font-face {
+  font-family: sunflower; /* set name */
+  src: url(../fonts/GlassAntiqua-Regular.ttf); /* url of the font */
+}
+/*552*/
+.title{
+  font-family: opiated;
+  text-align: center;
+  color:white;
+  font-size: 3.13rem;
+  padding-top: 39.86vh;
+  /*padding-bottom: 45.29vh;*/
+}
+
+#enterButton{
+  font-family: opiated;
+  text-align: center;
+  color:white;
+  font-size: 2rem;
+  padding-bottom: 45.29vh;
+  text-decoration: underline;
+  cursor:grab;
+}
+
+.fade-out {
+    animation: fadeOut 0.8s ease forwards;
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+
+.message{
+  font-family: sunflower;
+  text-align: center;
+  color:white;
+  font-size: 1.25rem;
+  padding-bottom:14.49vh;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.rosace{
+    position:absolute;
+  animation: spin 15s linear infinite;
+  opacity: 0.80;
+}
+
+#rosace1{
+  height:27.39vw;
+  width:27.39vw;
+  top: 19.444vw;
+  left: -13vw;
+}
+
+#rosace2{
+  height:31.3vw;
+  width:31.3vw;
+  top: -5vw;
+  right: -15vw;
+}
+
+hr{
+  width: 80%;
+  border: none;
+  border-top: 2px solid rgb(107, 66, 139);
+  border-radius: 2px;
+  padding-bottom: 14.49vh;
+}
+
+#svg{
+  display:flex;
+  justify-content: space-around;
+  width: 50%;
+  margin: 0 auto;
+  margin-bottom: 15vh;
+}
+
+#svg img{
+  width:5rem;
+  height:auto;
+}
+
+#door{
+  display:flex;
+  flex-direction: row;
+  justify-content: center;
+  background-image: url(../images/purple.gif);
+  background-size: 5rem 6rem;   /* width = 200px, height auto */
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor:grab;
+}
+
+#door img{
+  width:5rem;
+  height:auto;
+}
+
+.inter{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10%;
+}
+
+.inter img{
+  width: 30%;
+}
+
+.inter p{
+  width: 40%;
+}
+
+.floaty {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-3vw); /* how high it floats */
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+#giveup{
+  margin-left:15vw;
+  margin-right:15vw;
+}
+
+.hidden{
+  display:none;
+}

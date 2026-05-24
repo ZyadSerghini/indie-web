@@ -1,0 +1,39 @@
+#codex {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 30vh;
+}
+
+.row {
+    display: flex;
+    gap: 10vw;
+}
+
+.row-2 {
+    margin-top: -10px; /* small wave-like offset */
+}
+
+.circle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.arrow {
+    cursor: pointer;
+    font-size: 20px;
+    user-select: none;
+    color: rgb(58, 26, 83);
+}
+
+.rune-img {
+    width: 80px;
+    height: 80px;
+    border: 5px solid rgb(58, 26, 83);
+    border-radius: 50%;
+    background-image: url(../images/static.gif);
+}
+

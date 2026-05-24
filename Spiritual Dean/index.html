@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ᦓρ꠸᥅꠸ꪻꪊꪖꪶ ᦔꫀꪖꪀ</title><!--Ｓｐｉｒｉｔｕａｌ Ｄｅａｎ-->
+    <link rel="icon" type="image/gif" href="images/icon.gif">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/puzzle1.css">
+    <link rel="stylesheet" href="style/puzzle2.css">
+    <link rel="stylesheet" href="style/puzzle3.css">
+</head>
+<body>
+    <audio id="music" src = "audio/quiet_falling.m4a" loop></audio>
+    <h1 class="title">Spiritual Dean</h1>
+    <h2 id="enterButton">Enter</h2>
+    <img class = "rosace" id ="rosace1" src="images/rosace.png">
+    <img class = "rosace" id ="rosace2" src="images/rosace.png">
+<div id="contentWrapper" class="hidden">
+    <p class ="message">The way shall reveal itself to those who can see with the heart.</br>
+    Thou shall solve the tree conundrums for thy path to be clear once again.</p>
+
+    <hr>
+    
+    <div class="puzzle1">
+        <!--<img src="images/flowers.png" class="flowers">-->
+        <div class="square off"></div>
+        <div class="square off"></div>
+        <div class="square off"></div>
+        <div class="square off"></div>
+        <div class="square off"></div>
+        
+    </div>
+    <p id = 'debug'></p>
+
+    <div class = "inter">
+
+        <p class = "message">The path ahead is never truly hidden; it simply waits for your eyes to adjust.
+        Listen closely to the spaces between your thoughts—they are ancient and patient.
+        What you call mystery is only your own reflection, wrapped in different light.</p>
+
+        <img src="images/pyramid.png" class ="floaty">
+
+    </div>
+
+    <hr>
+
+    <div class ="puzzle2">
+        <div class="slide" id="slide"></div>
+    </div>
+    
+    <hr>
+
+    <div class = "inter">
+
+        <img src="images/pyramid.png" class ="floaty">
+
+        <p class = "message">Every puzzle you face is a mirror from another lifetime.
+        Touch it gently and it will offer you more than answers—it will offer remembrance.
+        The truth arrives not as thunder, but as a soft turning of the inner dawn.</p>
+
+    </div>
+
+<div id="codex">
+
+    <p class="message">From the first breath of dawn, the world freezes into silence.<br>
+        When time stirs again, the cycle awakens,<br>
+        and the path of humankind turns toward the hidden loom of fate.</p>
+
+    <div class="row row-1">
+        <div class="circle" data-index="0">
+            <div class="arrow up" onclick="shiftRune(0, 1)">▲</div>
+            <img class="rune-img" src="images/runes/ehwaz.png">
+            <div class="arrow down" onclick="shiftRune(0, -1)">▼</div>
+        </div>
+
+        <div class="circle" data-index="1">
+            <div class="arrow up" onclick="shiftRune(1, 1)">▲</div>
+            <img class="rune-img" src="images/runes/ehwaz.png">
+            <div class="arrow down" onclick="shiftRune(1, -1)">▼</div>
+        </div>
+
+        <div class="circle" data-index="2">
+            <div class="arrow up" onclick="shiftRune(2, 1)">▲</div>
+            <img class="rune-img" src="images/runes/ehwaz.png">
+            <div class="arrow down" onclick="shiftRune(2, -1)">▼</div>
+        </div>
+    </div>
+
+    <div class="row row-2">
+        <div class="circle" data-index="3">
+            <div class="arrow up" onclick="shiftRune(3, 1)">▲</div>
+            <img class="rune-img" src="images/runes/ehwaz.png">
+            <div class="arrow down" onclick="shiftRune(3, -1)">▼</div>
+        </div>
+
+        <div class="circle" data-index="4">
+            <div class="arrow up" onclick="shiftRune(4, 1)">▲</div>
+            <img class="rune-img" src="images/runes/ehwaz.png">
+            <div class="arrow down" onclick="shiftRune(4, -1)">▼</div>
+        </div>
+    </div>
+
+</div>
+
+<p class="message" id = "giveup">It’s all right to set the puzzle down for a while—some truths are meant to be felt, not solved.
+    Let the sun rest on your skin, a quiet reminder that you don’t have to try so hard in every moment.
+    Breathe slowly, and allow yourself to simply be, as the world continues softly without needing anything from you.
+</p>
+
+<div id="result"></div>
+
+    <hr>
+
+    <div id="svg">
+        <img id ="svg1" src="images/geometric-figure.svg">
+        <img id ="svg2" src="images/geometric-figure.svg">
+        <img id ="svg3" src="images/geometric-figure.svg">
+    </div>
+</div>
+
+    <script src="index.js"></script>
+</body>
+</html>

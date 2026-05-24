@@ -1,0 +1,137 @@
+#pfp{
+    width:8vw;
+    border-radius:4vw;
+    border:2px solid palevioletred;
+}
+
+#title{
+    max-width: 100%;
+}
+
+#isabelle{
+    width: auto;
+    height: 39vh;
+}
+
+#anime{
+    height:120%;
+}
+
+#pookies div{
+	display: flex;
+    justify-content: space-around;       /* vertically center the items */
+    align-items: center;
+    font-family: "Brush Script MT", cursive;
+    font-size:1.5em;
+    padding:0;
+    gap:10px;
+    color:#741353;
+}
+
+#red, #beige, #yellow{
+    width: 40%;
+    height: auto;
+    border:2px solid white;
+    border-radius:50%;
+
+    
+}
+
+#beige{
+    text-align: right;
+}
+
+#whisper{
+    width:30%;
+}
+
+#kitties img{
+    width:auto; 
+}
+
+#overstickers{
+    padding:0;
+    overflow:hidden;
+    max-width: 100%;
+    display:flex;
+    
+    gap: 1rem; 
+
+    background-color: plum;
+    border-left:5px solid purple;
+    border-right:5px solid purple
+}
+
+#diamond{
+    height: 50%;
+    width: 50%;
+}
+
+
+#tom_nook{
+    width:40%;
+    height: auto;
+}
+
+#chosen img{
+    width:3vw;
+    height: 3vw;
+}
+
+#fruits img{
+    width:3vw;
+}
+
+#boba{
+    display:flex;
+    align-items: flex-end;
+    width:35%;
+    height:35%;
+    
+}
+
+#boba img{
+    width:300%;
+    height:100%;
+}
+
+#intermediate img{
+    height: 50%;
+    width: 50%;
+}
+
+#small img{
+    height: 100%;
+    width: auto;
+}
+
+#bar img{
+    width:90%;
+    height: auto;
+    border-radius: 10%;
+}
+
+#stickers {
+    padding-top:0;
+    padding-bottom:0;
+
+    flex-shrink: 0;
+    display: flex;
+    justify-content: space-between; /* horizontally center the stickers */
+    align-items: center;      /* vertically center them */
+    gap: 1rem;                /* spacing between them */
+
+    animation: scroll 15s linear infinite;
+    
+}
+
+#stickers a img{
+    padding-top:0;
+    padding-bottom:0;
+}
+
+@keyframes scroll{
+    to {
+        transform: translateX(-100%);
+    }
+}

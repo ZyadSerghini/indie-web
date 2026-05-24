@@ -1,0 +1,52 @@
+@font-face {
+	font-family: Cheri; /* set name */
+	src: url(../fonts/CHERI___.TTF); /* url of the font */
+}
+
+h1{
+    font-family: 'Cheri', sans-serif;
+	color: white; /* fill color (inside of the letters) */
+	-webkit-text-stroke: 1px hotpink; /* border (outline) color and thickness */
+	text-align: center;
+}
+
+#center h1{
+	margin-top:2vh;
+}
+
+#poem{
+	text-align: center;
+}
+
+#author{
+	text-align:right;
+}
+
+#help{
+	border-radius: 5px;
+}
+
+#heya{
+	padding:1vw;
+}
+
+#animal_speaker{
+	height:95%;
+	margin-top: 0;
+	padding:0.5vw;
+}
+
+#scrapbook p{
+	color: #d38acb;
+}
+
+#intermediate p{
+	height:40%;
+	padding: 0.5vw;
+}
+
+#bar p{
+	text-align: center;
+	color:rgb(75, 123, 211);
+	margin:0;
+}

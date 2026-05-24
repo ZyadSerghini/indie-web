@@ -1,0 +1,82 @@
+/*LAYOUT 1 ===================================*/
+
+#layout{
+    display:grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 50% 50%;    
+}
+
+#pic{
+    grid-area: 1 / 1 / span 1/ span 1;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#pic img{
+    max-width: 100%;
+    max-height: 90%;
+    width: auto;
+    height: auto; 
+
+}
+
+#question{
+    grid-area: 2 / 1 / span 1/ span 1;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#answer{
+    grid-area: 1 / 2 / span 1/ span 1;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5vh;
+}
+
+
+#character{
+    grid-area: 2 / 2 / span 1/ span 1;
+    display:flex;
+    flex-direction: row;
+    padding:1vw;
+    gap: 2vw;
+    justify-content: center;
+    align-items: center;
+}
+
+#character p{
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+#character img{
+    max-height: 70%;
+    max-width: 30%;
+    width: auto;
+    height: auto;
+}
+
+#finished{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+#tree{
+    height: 30vw;
+    
+}
+
+#thanks{
+    text-align: enter;
+    color: black;
+    margin-top:0vh;
+    padding:0;
+    font-size: 2rem;
+}

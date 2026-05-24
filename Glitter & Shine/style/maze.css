@@ -1,0 +1,62 @@
+  #scrapbook {
+    grid-area:8 / 1 / span 2/ span 3;
+    /*width: 500px;*/
+    background: #fff;
+    border: 5px solid #d38acb;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.15);
+    text-align: center;
+  }
+
+  .sticky {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+    padding-bottom: 0;
+    margin-bottom: 0;
+  }
+
+  .sticky img {
+    width: 6vw;
+    height: 6vw;
+    object-fit: contain;
+    cursor: grab;
+  }
+
+  .drop-spot {
+    width: 150px;
+    height: 150px;
+    border: 3px dashed #c47ac0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-bottom: 15px;
+  }
+
+  button {
+    padding: 8px 12px;
+    margin: 5px;
+    border: none;
+    background: #d38acb;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+  }
+
+
+#page-title{
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+#scrapbook p{
+    margin-top: 0;
+}
