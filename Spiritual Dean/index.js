@@ -126,8 +126,8 @@ function isSolved(board) {
 			valid[1] = false;
 			return false;
   		}
-	return true;
 	}
+	return true;
 }
 
 // DOM swap helper
