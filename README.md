@@ -25,8 +25,9 @@ I made these challenges as a tribute to the indie web: the hand-coded, sticker-c
         <strong>Reveal solution</strong>
     </summary><br>
 
-- **Squares:** each click toggles a square and its two neighbours (the row wraps around). Clicking all five squares once lights them all.
-- **Spiral:** solve the 3x3 sliding puzzle.
+- **Squares:** each click toggles a square and its two neighbours (the row wraps around). Click each of the five squares once, in any order: 5 clicks is the shortest and only solution.
+- **Spiral:** the shortest solution takes 22 moves. Starting with the gap in the bottom-right corner, slide the tile next to the gap in this direction each time:
+  `↓ → ↑ → ↓ ↓ ← ← ↑ → ↑ ← ↓ → → ↓ ← ← ↑ → ↑ ←`
 - **Codex:** read the riddle as a sequence of runes: Dagaz (dawn), Isa (ice), Jera (the yearly cycle), Mannaz (humankind), Perthro (fate).
 
 </details>
@@ -125,21 +126,21 @@ All characters, artworks, songs and fonts belong to their respective owners. Cli
 - **Fonts:** [Anarchaos](https://www.fontspace.com/anarchaos-font-f34511) by Krisna Teja, [Heraldic Shadows](https://www.myfonts.com/collections/heraldic-shadows-font-imoodev) by Imoodev, [Hello Fanny](https://www.fontspace.com/hello-fanny-font-f89444) by FinTypeStudio, HypnOS Blackout (made with FontStruct, author unknown)
 - **Question pictures**, each taken from the work its question is about:
 
-| Picture | Work | Rights |
-| --- | --- | --- |
-| [`0.jpg`](./The%20Purgatory/images/pictures/0.jpg) | The Backrooms | original anonymous 4chan photo |
-| [`1.jpg`](./The%20Purgatory/images/pictures/1.jpg) | _MyHouse.wad_ | Steve Nelson (Veddge) |
-| [`2.jpg`](./The%20Purgatory/images/pictures/2.jpg) | _The Mandela Catalogue_ | Alex Kister |
-| [`3.jpg`](./The%20Purgatory/images/pictures/3.jpg) | _Everywhere at the End of Time_ | The Caretaker (Leyland Kirby) |
-| [`4.jpg`](./The%20Purgatory/images/pictures/4.jpg) | _Too Many Cooks_ | Casper Kelly / Adult Swim |
-| [`5.jpg`](./The%20Purgatory/images/pictures/5.jpg) | _Sally Face_ | Steve Gabry / Portable Moose |
-| [`6.jpg`](./The%20Purgatory/images/pictures/6.jpg) | 2018 Hawaii false missile alert | news photograph |
-| [`7.jpg`](./The%20Purgatory/images/pictures/7.jpg) | _No, I'm not a Human_ | Trioskaz / Critical Reflex |
-| [`8.jpg`](./The%20Purgatory/images/pictures/8.jpg) | _OMORI_ | OMOCAT |
-| [`9.jpg`](./The%20Purgatory/images/pictures/9.jpg) | DEADCITIZEN | DEADCITIZEN |
-| [`10.jpg`](./The%20Purgatory/images/pictures/10.jpg) | _Danganronpa Another Episode: Ultra Despair Girls_ | Spike Chunsoft |
-| [`11.jpg`](./The%20Purgatory/images/pictures/11.jpg) | Tereska, Poland, 1948 | David "Chim" Seymour / Magnum Photos |
-| [`12.jpg`](./The%20Purgatory/images/pictures/12.jpg) | _Iron Lung_ | David Szymanski |
-| [`13.jpg`](./The%20Purgatory/images/pictures/13.jpg) | _Sesame Street_, episode 847 | Sesame Workshop |
+| Picture                                              | Work                                               | Rights                               |
+| ---------------------------------------------------- | -------------------------------------------------- | ------------------------------------ |
+| [`0.jpg`](./The%20Purgatory/images/pictures/0.jpg)   | The Backrooms                                      | original anonymous 4chan photo       |
+| [`1.jpg`](./The%20Purgatory/images/pictures/1.jpg)   | _MyHouse.wad_                                      | Steve Nelson (Veddge)                |
+| [`2.jpg`](./The%20Purgatory/images/pictures/2.jpg)   | _The Mandela Catalogue_                            | Alex Kister                          |
+| [`3.jpg`](./The%20Purgatory/images/pictures/3.jpg)   | _Everywhere at the End of Time_                    | The Caretaker (Leyland Kirby)        |
+| [`4.jpg`](./The%20Purgatory/images/pictures/4.jpg)   | _Too Many Cooks_                                   | Casper Kelly / Adult Swim            |
+| [`5.jpg`](./The%20Purgatory/images/pictures/5.jpg)   | _Sally Face_                                       | Steve Gabry / Portable Moose         |
+| [`6.jpg`](./The%20Purgatory/images/pictures/6.jpg)   | 2018 Hawaii false missile alert                    | news photograph                      |
+| [`7.jpg`](./The%20Purgatory/images/pictures/7.jpg)   | _No, I'm not a Human_                              | Trioskaz / Critical Reflex           |
+| [`8.jpg`](./The%20Purgatory/images/pictures/8.jpg)   | _OMORI_                                            | OMOCAT                               |
+| [`9.jpg`](./The%20Purgatory/images/pictures/9.jpg)   | DEADCITIZEN                                        | DEADCITIZEN                          |
+| [`10.jpg`](./The%20Purgatory/images/pictures/10.jpg) | _Danganronpa Another Episode: Ultra Despair Girls_ | Spike Chunsoft                       |
+| [`11.jpg`](./The%20Purgatory/images/pictures/11.jpg) | Tereska, Poland, 1948                              | David "Chim" Seymour / Magnum Photos |
+| [`12.jpg`](./The%20Purgatory/images/pictures/12.jpg) | _Iron Lung_                                        | David Szymanski                      |
+| [`13.jpg`](./The%20Purgatory/images/pictures/13.jpg) | _Sesame Street_, episode 847                       | Sesame Workshop                      |
 
 Some of the assets used here could not be traced back to their original creator. If your work appears in these websites, please contact me and I will credit it or remove it.
